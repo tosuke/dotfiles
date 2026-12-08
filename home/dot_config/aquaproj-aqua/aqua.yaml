@@ -84,4 +84,4 @@ packages:
   # Typst
   - name: typst/typst@v0.15.1
   - name: Enter-tainer/typstyle@v0.15.3
-  - name: Myriad-Dreamin/tinymist@v0.15.12
+  - name: Myriad-Dreamin/tinymist@v0.15.14
