@@ -6,7 +6,7 @@ vim.pack.add({
     { src = "https://github.com/delphinus/budoux.lua", name = "budoux.lua", version = "v1.0.2" },
     -- renovate: digest=15070f77066fce582f5fae09ce4faa080c33aefd
     { src = "https://github.com/oahlen/iceberg.nvim", name = "iceberg.nvim", version = "main" },
-    -- renovate: digest=108592ebb16d57cbf84d994183327fe643dfa730
+    -- renovate: digest=c5ee3a933a349dbda2c33f687481745c48b0d093
     { src = "https://github.com/Julian/lean.nvim", name = "lean.nvim", version = "main" },
     -- renovate: digest=1345d191bb3da9c7b0e977f4387c5761f9bff68d
     { src = "https://github.com/echasnovski/mini.nvim", name = "mini.nvim", version = "v0.18.0" },
