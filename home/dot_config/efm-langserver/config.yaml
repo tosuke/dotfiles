@@ -78,10 +78,10 @@ tools:
       - .yamllint
       - .yamllint.yml
       - .yamllint.yaml
-  actionlint: &actionlint
+  jactionlint: &jactionlint
     lint-command: >
       bash -c '[[ "${INPUT}" =~ \.github/workflows/ ]] &&
-      actionlint -oneline -no-color -stdin-filename ${INPUT} -'
+      jactionlint --profile correctness --oneline --no-color --stdin-filename ${INPUT} -'
     lint-stdin: true
     lint-formats:
       - "%f:%l:%c: %m"
@@ -141,7 +141,7 @@ languages:
   yaml:
     - <<: *prettier-or-oxfmt
     - <<: *yamllint
-    - <<: *actionlint
+    - <<: *jactionlint
   terraform:
     - <<: *terraform-fmt
   # shell
