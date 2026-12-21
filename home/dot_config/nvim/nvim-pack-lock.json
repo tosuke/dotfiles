@@ -11,7 +11,7 @@
       "version": "'main'"
     },
     "lean.nvim": {
-      "rev": "108592ebb16d57cbf84d994183327fe643dfa730",
+      "rev": "22a6cf97b18b10c04cff1d1f48c777c12f26cd98",
       "src": "https://github.com/Julian/lean.nvim",
       "version": "'main'"
     },
