@@ -21,9 +21,9 @@
       "version": "'v3.15.0'"
     },
     "mini.nvim": {
-      "rev": "1345d191bb3da9c7b0e977f4387c5761f9bff68d",
+      "rev": "f611abdd2ce4fc5851ff971b914848c98054fe46",
       "src": "https://github.com/echasnovski/mini.nvim",
-      "version": "'v0.18.0'"
+      "version": "'v0.19.0'"
     },
     "nvim-lspconfig": {
       "rev": "4648fd8ba5c678d7e2db75ae44ffac269bb589d8",

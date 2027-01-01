@@ -8,8 +8,8 @@ vim.pack.add({
     { src = "https://github.com/oahlen/iceberg.nvim", name = "iceberg.nvim", version = "main" },
     -- renovate: digest=108592ebb16d57cbf84d994183327fe643dfa730
     { src = "https://github.com/Julian/lean.nvim", name = "lean.nvim", version = "main" },
-    -- renovate: digest=1345d191bb3da9c7b0e977f4387c5761f9bff68d
-    { src = "https://github.com/echasnovski/mini.nvim", name = "mini.nvim", version = "v0.18.0" },
+    -- renovate: digest=f611abdd2ce4fc5851ff971b914848c98054fe46
+    { src = "https://github.com/echasnovski/mini.nvim", name = "mini.nvim", version = "v0.19.0" },
     -- renovate: digest=fc7b492343868b85dea8569310ee892cb098ebf1
     { src = "https://github.com/delphinus/md-render.nvim", name = "md-render.nvim", version = "v3.15.0" },
     -- renovate: digest=4648fd8ba5c678d7e2db75ae44ffac269bb589d8
