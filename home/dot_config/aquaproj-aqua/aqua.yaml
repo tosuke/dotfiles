@@ -53,7 +53,7 @@ packages:
   # TOML
   - name: tombi-toml/tombi@v1.11.4
   # Jsonnet
-  - name: grafana/jsonnet-language-server@v0.17.0
+  - name: grafana/jsonnet-language-server@v0.18.0
   # Go
   - name: golang/go@go1.27.5
   - name: golang.org/x/tools/gopls@v0.25.0
