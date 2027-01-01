@@ -10,8 +10,8 @@ vim.pack.add({
     { src = "https://github.com/Julian/lean.nvim", name = "lean.nvim", version = "main" },
     -- renovate: digest=1345d191bb3da9c7b0e977f4387c5761f9bff68d
     { src = "https://github.com/echasnovski/mini.nvim", name = "mini.nvim", version = "v0.18.0" },
-    -- renovate: digest=fc7b492343868b85dea8569310ee892cb098ebf1
-    { src = "https://github.com/delphinus/md-render.nvim", name = "md-render.nvim", version = "v3.15.0" },
+    -- renovate: digest=678b78b1c20c701bdc1f5c647ea79f8029f81cfe
+    { src = "https://github.com/delphinus/md-render.nvim", name = "md-render.nvim", version = "v3.18.2" },
     -- renovate: digest=4648fd8ba5c678d7e2db75ae44ffac269bb589d8
     { src = "https://github.com/neovim/nvim-lspconfig", name = "nvim-lspconfig", version = "v2.13.0" },
     -- renovate: digest=74b06c6c75e4eeb3108ec01852001636d85a932b

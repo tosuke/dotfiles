@@ -16,9 +16,9 @@
       "version": "'main'"
     },
     "md-render.nvim": {
-      "rev": "fc7b492343868b85dea8569310ee892cb098ebf1",
+      "rev": "678b78b1c20c701bdc1f5c647ea79f8029f81cfe",
       "src": "https://github.com/delphinus/md-render.nvim",
-      "version": "'v3.15.0'"
+      "version": "'v3.18.2'"
     },
     "mini.nvim": {
       "rev": "1345d191bb3da9c7b0e977f4387c5761f9bff68d",
